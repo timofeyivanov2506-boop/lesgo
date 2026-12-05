@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Klipper" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0F0F14</item>
+        <item name="android:statusBarColor">#FF0F0F14</item>
+        <item name="android:navigationBarColor">#FF0F0F14</item>
+    </style>
+</resources>
